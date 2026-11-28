@@ -463,69 +463,69 @@
 <priority>0.7000000000000001</priority>
 </url>
 <url>
-<loc>https://mcars.be/cases</loc>
-<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/cases" />
-<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/cases" />
-<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/cases" />
-<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/cases" />
-<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/cases" />
-<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/cases" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/cases" />
+<loc>https://mcars.be/galerij</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/galerij" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/galerij" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/galerij" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/galerij" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/galerij" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/galerij" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/galerij" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://mcars.be/fr/cases</loc>
-<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/cases" />
-<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/cases" />
-<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/cases" />
-<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/cases" />
-<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/cases" />
-<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/cases" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/cases" />
+<loc>https://mcars.be/fr/galerij</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/galerij" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/galerij" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/galerij" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/galerij" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/galerij" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/galerij" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/galerij" />
 <priority>0.7000000000000001</priority>
 </url>
 <url>
-<loc>https://mcars.be/en/cases</loc>
-<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/cases" />
-<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/cases" />
-<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/cases" />
-<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/cases" />
-<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/cases" />
-<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/cases" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/cases" />
+<loc>https://mcars.be/en/galerij</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/galerij" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/galerij" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/galerij" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/galerij" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/galerij" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/galerij" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/galerij" />
 <priority>0.7000000000000001</priority>
 </url>
 <url>
-<loc>https://mcars.be/de/cases</loc>
-<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/cases" />
-<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/cases" />
-<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/cases" />
-<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/cases" />
-<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/cases" />
-<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/cases" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/cases" />
+<loc>https://mcars.be/de/galerij</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/galerij" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/galerij" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/galerij" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/galerij" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/galerij" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/galerij" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/galerij" />
 <priority>0.7000000000000001</priority>
 </url>
 <url>
-<loc>https://mcars.be/es/cases</loc>
-<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/cases" />
-<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/cases" />
-<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/cases" />
-<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/cases" />
-<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/cases" />
-<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/cases" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/cases" />
+<loc>https://mcars.be/es/galerij</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/galerij" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/galerij" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/galerij" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/galerij" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/galerij" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/galerij" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/galerij" />
 <priority>0.7000000000000001</priority>
 </url>
 <url>
-<loc>https://mcars.be/it/cases</loc>
-<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/cases" />
-<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/cases" />
-<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/cases" />
-<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/cases" />
-<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/cases" />
-<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/cases" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/cases" />
+<loc>https://mcars.be/it/galerij</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/galerij" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/galerij" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/galerij" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/galerij" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/galerij" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/galerij" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/galerij" />
 <priority>0.7000000000000001</priority>
 </url>
 <url>
@@ -1450,6 +1450,72 @@
 <xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/eventtransport" />
 <xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/eventtransport" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/eventtransport" />
+<priority>0.7000000000000001</priority>
+</url>
+<url>
+<loc>https://mcars.be/diensten/stockage</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/stockage" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://mcars.be/fr/diensten/stockage</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/stockage" />
+<priority>0.7000000000000001</priority>
+</url>
+<url>
+<loc>https://mcars.be/en/diensten/stockage</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/stockage" />
+<priority>0.7000000000000001</priority>
+</url>
+<url>
+<loc>https://mcars.be/de/diensten/stockage</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/stockage" />
+<priority>0.7000000000000001</priority>
+</url>
+<url>
+<loc>https://mcars.be/es/diensten/stockage</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/stockage" />
+<priority>0.7000000000000001</priority>
+</url>
+<url>
+<loc>https://mcars.be/it/diensten/stockage</loc>
+<xhtml:link rel="alternate" hreflang="nl" href="https://mcars.be/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://mcars.be/fr/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://mcars.be/en/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="de" href="https://mcars.be/de/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="es" href="https://mcars.be/es/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="it" href="https://mcars.be/it/diensten/stockage" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mcars.be/diensten/stockage" />
 <priority>0.7000000000000001</priority>
 </url>
 <url>
